@@ -2,6 +2,10 @@
 
 A small Mac menu bar app that tells you when your disk is getting full, and shows what you can clear and how.
 
+<img src="docs/screenshot.png" width="520" alt="The mE - Disk Guard window: the disk is 82% used against a 75% limit, with a list of what is safe to clear and what to check yourself">
+
+*The app window, with example numbers.*
+
 - **Alert at a limit you set.** 75% by default, from 50% to 95%. It alerts when you cross the limit, then again only if the disk grows 5 more points or a day passes.
 - **Safe to clear here.** App caches, Xcode build files, npm and Gradle downloads, and Docker's build cache. Each one says what it is and what happens once it is gone, and asks before it deletes.
 - **Check these yourself.** Docker images and volumes, AI models, simulators, device backups, Downloads and Trash. The app shows the size, how to clear it, and opens the place. It never deletes these.
