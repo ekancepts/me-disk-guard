@@ -21,7 +21,11 @@ It also runs `docker builder prune -af` if you clear Docker's build cache. Anyth
 
 ## Install
 
-There is no ready-made download yet. For now, build it yourself as below.
+1. Download `mE-Disk-Guard.zip` from the [latest release](https://github.com/ekancepts/me-disk-guard/releases/latest).
+2. Open the zip and move **mE - Disk Guard** to Applications.
+3. Open it. It appears in the menu bar, not in the Dock. Allow notifications so you get the alert.
+
+Needs macOS 14 or later, on Apple silicon or Intel. The app is signed and notarized by Apple.
 
 ## Build
 
@@ -32,7 +36,7 @@ swift test
 ./scripts/bundle.sh        # makes dist/mE - Disk Guard.app
 ```
 
-Move the app to Applications, open it, and turn on "Start at login" if you want it always running.
+Turn on "Start at login" in the app if you want it always running.
 
 ## Release
 
