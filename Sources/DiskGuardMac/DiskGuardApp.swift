@@ -28,7 +28,7 @@ struct DiskGuardApp: App {
             Divider()
             Button("See what to clear…") { model.showWindow() }
             Divider()
-            Button("Quit Disk Guard") { NSApp.terminate(nil) }
+            Button("Quit mE - Disk Guard") { NSApp.terminate(nil) }
         } label: {
             Image(systemName: model.isOver ? "exclamationmark.triangle.fill" : "internaldrive")
             Text("\(Int(model.usage.percent))%")
@@ -78,7 +78,7 @@ struct MainView: View {
                 } header: {
                     Text("Check these yourself")
                 } footer: {
-                    Text("These can hold things you need, so Disk Guard never deletes them.")
+                    Text("These can hold things you need, so mE - Disk Guard never deletes them.")
                 }
             }
             Section("Your biggest folders") { biggest }

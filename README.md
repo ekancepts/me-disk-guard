@@ -1,4 +1,4 @@
-# Disk Guard
+# mE - Disk Guard
 
 A small Mac menu bar app that tells you when your disk is getting full, and shows what you can clear and how.
 
@@ -29,7 +29,7 @@ Needs macOS 14 or later and Xcode 16 or later.
 
 ```sh
 swift test
-./scripts/bundle.sh        # makes dist/Disk Guard.app
+./scripts/bundle.sh        # makes dist/mE - Disk Guard.app
 ```
 
 Move the app to Applications, open it, and turn on "Start at login" if you want it always running.

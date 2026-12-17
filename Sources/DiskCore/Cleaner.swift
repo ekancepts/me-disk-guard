@@ -6,7 +6,7 @@ public enum Cleaner {
         case commandFailed(String)
         public var errorDescription: String? {
             switch self {
-            case .notAllowed(let p): "Disk Guard does not delete from \(p)."
+            case .notAllowed(let p): "mE - Disk Guard does not delete from \(p)."
             case .commandFailed(let c): "This command did not finish: \(c)"
             }
         }

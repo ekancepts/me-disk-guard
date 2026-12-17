@@ -1,11 +1,11 @@
 #!/bin/sh
-# Builds dist/Disk Guard.app from the Swift package.
+# Builds dist/mE - Disk Guard.app from the Swift package.
 set -eu
 cd "$(dirname "$0")/.."
 
 swift build -c release --arch arm64 --arch x86_64 --product DiskGuardMac
 bin="$(swift build -c release --arch arm64 --arch x86_64 --show-bin-path)"
-app="dist/Disk Guard.app"
+app="dist/mE - Disk Guard.app"
 rm -rf "$app"
 mkdir -p "$app/Contents/MacOS"
 cp "$bin/DiskGuardMac" "$app/Contents/MacOS/DiskGuardMac"
@@ -17,7 +17,7 @@ cat > "$app/Contents/Info.plist" <<'PLIST'
     <key>CFBundleExecutable</key><string>DiskGuardMac</string>
     <key>CFBundleIconFile</key><string>AppIcon</string>
     <key>CFBundleIdentifier</key><string>com.ekancepts.diskguard.mac</string>
-    <key>CFBundleName</key><string>Disk Guard</string>
+    <key>CFBundleName</key><string>mE - Disk Guard</string>
     <key>CFBundlePackageType</key><string>APPL</string>
     <key>CFBundleShortVersionString</key><string>0.1.0</string>
     <key>CFBundleVersion</key><string>1</string>

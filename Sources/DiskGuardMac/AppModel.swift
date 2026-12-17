@@ -87,7 +87,7 @@ final class AppModel: NSObject, ObservableObject {
     func showWindow() {
         if window == nil {
             let w = NSWindow(contentViewController: NSHostingController(rootView: MainView(model: self)))
-            w.title = "Disk Guard"
+            w.title = "mE - Disk Guard"
             w.styleMask = [.titled, .closable, .miniaturizable, .resizable]
             w.setContentSize(NSSize(width: 660, height: 720))
             w.isReleasedWhenClosed = false
